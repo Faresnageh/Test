@@ -1,0 +1,6 @@
+*.env
+.log*
+*.log
+*.lgo
+.env*
+!.env.example
